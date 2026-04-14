@@ -1,0 +1,9 @@
+# SSH 目标服务器配置
+SSH_HOST = "111.228.24.62"
+SSH_PORT = 22
+SSH_USER = "wm"
+SSH_PASSWORD = "123"
+
+# Web 服务配置
+WEB_HOST = "0.0.0.0"
+WEB_PORT = 8000
